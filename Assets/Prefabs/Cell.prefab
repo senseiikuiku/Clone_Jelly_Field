@@ -102,6 +102,7 @@ GameObject:
   - component: {fileID: 4232409061895329214}
   - component: {fileID: 5351513597424039865}
   - component: {fileID: 4003545563509036944}
+  - component: {fileID: 7695049122234499678}
   m_Layer: 0
   m_Name: Cell
   m_TagString: Untagged
@@ -203,3 +204,20 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1.532004}
   m_Center: {x: 0, y: 0, z: -0.2660026}
+--- !u!114 &7695049122234499678
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6521704893323182534}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 976005a57d4f54e41854d6270235cfef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GridCellData
+  gridX: 0
+  gridY: 0
+  hasBlock: 0
+  cellShape: 0
+  piecesData: []
