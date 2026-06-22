@@ -13,7 +13,7 @@ public enum BlockShape
 }
 
 [System.Serializable]
-public class PieceSetup
+public class PieceSetup // Dữ liệu thiết lập cho từng mảnh trong khối, bao gồm vị trí và kích thước tương đối so với ô lưới
 {
     public Vector3 localPosition;
     public Vector3 localScale;

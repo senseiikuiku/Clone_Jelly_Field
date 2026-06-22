@@ -22,10 +22,10 @@ public class InputManager : MonoBehaviour
             {
                 DraggableBlock block = hit.collider.GetComponent<DraggableBlock>();
 
-                if (block != null)
+                if (block != null && block.enabled)
                 {
                     currentTargetBlock = block;
-                    currentTargetBlock.StartDrag(); // Bắt đầu kéo block
+                    currentTargetBlock.StartDrag();
                 }
             }
         }

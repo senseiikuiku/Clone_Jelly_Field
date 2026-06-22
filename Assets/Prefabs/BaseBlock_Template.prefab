@@ -40,6 +40,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 445159555765304857}
+  - component: {fileID: -4507240085175912085}
   m_Layer: 6
   m_Name: BaseBlock_Template
   m_TagString: Untagged
@@ -63,3 +64,21 @@ Transform:
   - {fileID: 2399272336148397436}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &-4507240085175912085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4739119485816854806}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fadeeaaa2726c9449d53d4ba849141b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DraggableBlock
+  visualTransform: {fileID: 2399272336148397436}
+  jiggleIntensity: 1.5
+  returnSpeed: 8
+  scaleUpEase: 27
+  returnMoveEase: 6
+  jellyReleaseEase: 24

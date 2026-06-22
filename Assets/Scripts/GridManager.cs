@@ -18,6 +18,9 @@ public class GridRow
 
 public class GridManager : MonoBehaviour
 {
+    [Header("References")]
+    [SerializeField] private BlockSpawner blockSpawner;
+
     [Header("Grid Settings")]
     [SerializeField] private int rows = 5;
     [SerializeField] private int columns = 5;
@@ -65,6 +68,11 @@ public class GridManager : MonoBehaviour
         // Khởi tạo mảng ma trận theo đúng kích thước Grid
         gridMatrix = new GridCellData[(int)columns, (int)rows];
         GenerateGrid();
+
+        if (blockSpawner != null)
+        {
+            blockSpawner.SpawnBlocksOnPlates(gridMatrix, columns, rows);
+        }
     }
 
     private void GenerateGrid()
